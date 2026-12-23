@@ -24,7 +24,7 @@
 >
 > - **Installation locale** : ouvrir `index.html` dans un navigateur moderne (PC ou mobile).
 > - **Configuration IA** : ajouter sa clé API Gemini via l'icône de paramètres pour activer **Prof. Mathéo**, les exercices et la génération de fiches.
-> - **Confort & Persistance** : bascule clair/sombre et sauvegarde automatique locale (`localStorage`) pour l'historique, les fiches et le cahier de texte.
+> - **Confort & Persistance** : bascule clair/sombre et sauvegarde automatique locale pour l'historique, les fiches et le cahier de texte.
 
 ---
 
