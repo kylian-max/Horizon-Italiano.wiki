@@ -5,5 +5,7 @@ Pas besoin d'être déjà à l'aise en italien ni de tout retenir du premier cou
 ---
 
 - 👉 **[Passer au sommaire →](Sommaire)**
+
 - 📖 **[Partie Verbe (auxiliaires & méthode) →](Verbe)**
+
 - 📘 **[Partie Grammaire (règles & méthode) →](Grammaire)**
