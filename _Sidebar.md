@@ -1,9 +1,7 @@
 <div align="center">
 
 # Sommaire du Wiki — Horizon Italiano
-*Index structuré des fiches, règles linguistiques, outils et ressources du projet.*
 
----
 
 [**Accueil du Wiki**](Home) · [**Sommaire**](Sommaire) · [**Verbes**](Verbe) · [**Grammaire**](Grammaire) · [**Discussions**](../../discussions)
 
