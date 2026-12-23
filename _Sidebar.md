@@ -1,9 +1,7 @@
 <div align="center">
 
 # Sommaire du Wiki — Horizon Italiano
-*Index structuré des fiches, règles linguistiques, outils et ressources du projet.*
 
----
 
 [**Accueil du Wiki**](Home) · [**Sommaire**](Sommaire) · [**Verbes**](Verbe) · [**Grammaire**](Grammaire)
 
@@ -27,3 +25,10 @@
 > - **Installation locale** : ouvrir `index.html` dans un navigateur moderne (PC ou mobile).
 > - **Configuration IA** : ajouter sa clé API Gemini via l'icône de paramètres pour activer **Prof. Mathéo**, les exercices et la génération de fiches.
 > - **Confort & Persistance** : bascule clair/sombre et sauvegarde automatique locale (`localStorage`) pour l'historique, les fiches et le cahier de texte.
+
+---
+
+> [!IMPORTANT]
+> **État de la documentation**
+>
+> Les pages du Wiki évoluent au fil des itérations d'**Horizon Italiano**. Certaines fiches peuvent encore être complétées ou reformulées.
